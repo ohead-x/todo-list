@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/**
+ * 디자인 시안 기반 컬러 시스템
+ * - slate: 배경 및 텍스트 계층
+ * - violet: 주요 액션 및 브랜드 컬러
+ */
+@theme {
+  /* Slate - 배경/텍스트 */
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-slate-950: #020617;
+
+  /* Violet - 브랜드/액션 */
+  --color-violet-50: #f5f3ff;
+  --color-violet-100: #ede9fe;
+  --color-violet-200: #ddd6fe;
+  --color-violet-300: #c4b5fd;
+  --color-violet-400: #a78bfa;
+  --color-violet-500: #8b5cf6;
+  --color-violet-600: #7c3aed;
+  --color-violet-700: #6d28d9;
+  --color-violet-800: #5b21b6;
+  --color-violet-900: #4c1d95;
+
+  /* 시멘틱 토큰 */
+  --color-bg-primary: var(--color-slate-900);
+  --color-bg-secondary: var(--color-slate-800);
+  --color-bg-tertiary: var(--color-slate-700);
+  --color-text-primary: var(--color-slate-50);
+  --color-text-secondary: var(--color-slate-400);
+  --color-text-tertiary: var(--color-slate-500);
+  --color-brand: var(--color-violet-600);
+  --color-brand-hover: var(--color-violet-500);
+  --color-brand-light: var(--color-violet-100);
+  --color-border: var(--color-slate-700);
+  --color-danger: #ef4444;
+  --color-danger-hover: #dc2626;
+
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, system-ui,
+    Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR",
+    "Malgun Gothic", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-primary text-text-primary font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .container-app {
+    @apply mx-auto w-full px-4 sm:px-6 lg:px-8;
+    max-width: 768px;
+  }
+}
